@@ -1,1 +1,1 @@
-Documentation page: https://mist.io/docs/index.html
+Documentation page: http://docs.mist.io/
